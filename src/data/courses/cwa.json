@@ -81,6 +81,15 @@
       "title": "Class 08, Patterns",
       "file": "cwa08",
       "slides": "https://slides.bjarni-gunnarsson.net/2026-2027/cwa08/1"
+    },
+    {
+      "date": "10.12.2026",
+      "title": "Class 09, Synthesis",
+      "file": "cwa09",
+      "slides": "https://slides.bjarni-gunnarsson.net/2026-2027/cwa09/1",
+      "tools": [
+        { "label": "Partial tables", "url": "https://slides.bjarni-gunnarsson.net/2026-2027/cwa09/demos/spectra/index.html" }
+      ]
     }
   ]
 }
