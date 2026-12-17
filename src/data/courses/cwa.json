@@ -90,6 +90,12 @@
       "tools": [
         { "label": "Partial tables", "url": "https://slides.bjarni-gunnarsson.net/2026-2027/cwa09/demos/spectra/index.html" }
       ]
+    },
+    {
+      "date": "17.12.2026",
+      "title": "Class 10, Signals",
+      "file": "cwa10",
+      "slides": "https://slides.bjarni-gunnarsson.net/2026-2027/cwa10/1"
     }
   ]
 }
